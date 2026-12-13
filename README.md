@@ -4,7 +4,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Corporate-Benefits-Brokerage/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Benefits-Brokerage/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Benefits-Brokerage?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Benefits-Brokerage/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Benefits-Brokerage?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="iGitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,21 +58,21 @@ The global **employee benefits brokerage** market is estimated at **$49.5 billio
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any star badge to view the repository's stargazers.*
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **GPL-3.0 open-source HRMS with benefits-adjacent features** including employee benefit claims, expense claims, leave management, and payroll. **Best for teams wanting benefits administration within a complete open-source HR suite** rather than a standalone benefits tool.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   **LGPL-3.0 open-source HRMS built on Django** featuring employee onboarding, payroll, allowances, deductions, and HR workflows. **Best for organizations seeking a modern, customizable Python/Django HR foundation** to manage employee entitlements and compensation.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   **GPL-3.0 open-source HR management system** offering personnel information management, leave, time tracking, and benefits/compensation tracking modules. **Best for SMBs wanting a battle-tested, self-hosted HRIS** with a large community.
 
-- **[CybroOdoo Open HRMS](https://github.com/CybroOdoo/OpenHRMS)** [![GitHub stars](https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white)](https://github.com/CybroOdoo/OpenHRMS/stargazers)  
+- **[CybroOdoo Open HRMS](https://github.com/CybroOdoo/OpenHRMS)** [![GitHub_Stars](https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white)](https://github.com/CybroOdoo/OpenHRMS/stargazers)  
   **LGPL-3.0 open-source HRMS suite for Odoo** covering perks, family benefits, insurance tracking, payroll, and leave. **Best as a broader Odoo HR foundation** that includes benefits alongside core HR operations.
 
-- **[bf_employee_experience (Odoo)](https://github.com/Symbifox/odoo-modules)** [![GitHub stars](https://img.shields.io/github/stars/Symbifox/odoo-modules?style=social&color=white)](https://github.com/Symbifox/odoo-modules/stargazers)  
+- **[bf_employee_experience (Odoo)](https://github.com/Symbifox/odoo-modules)** [![GitHub_Stars](https://img.shields.io/github/stars/Symbifox/odoo-modules?style=social&color=white)](https://github.com/Symbifox/odoo-modules/stargazers)  
   **The most complete open-source benefits catalogue with eligibility rules, usage tracking, and cost analytics** (**LGPL-3.0 licensed** for Odoo). Features five core models (`bf.ex.benefit`, `bf.ex.eligibility.rule`, `bf.ex.entitlement`, `bf.ex.usage`, `bf.ex.claim`), strict privacy controls (`hr.group_hr_user`), and a starter catalogue of 10 common benefits. **Best for organizations already on Odoo** wanting structured benefits administration without per-employee SaaS fees.
 
 > **🧭 Architecture Takeaway:** The open-source path to corporate benefits is **administration, not brokerage**. Use **bf_employee_experience**, **Frappe HR**, **Horilla**, or **OrangeHRM** for self-hosted benefits catalogues and HRIS workflows, while partnering with licensed commercial brokers (Marsh McLennan, Newfront, Nava) or PEOs (Rippling, TriNet, Justworks, Insperity) for carrier negotiation and plan placement.
