@@ -1,26 +1,47 @@
-# Awesome-Corporate-Benefits-Brokerage
+![Awesome Corporate Benefits Brokerage Banner](assets/banner.svg)
 
-## Top Corporate Benefits Brokerage Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Benefits-Brokerage/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Benefits-Brokerage/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Benefits-Brokerage?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="iGitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Benefits Administration, Carrier Connectivity & Self-Hosted Benefits Catalogues*  
-**Last updated: March 2026**
+# 🏢 Awesome Corporate Benefits Brokerage
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Corporate Benefits Brokerage**. These tools help employers and brokers design, administer, and manage employee benefits programs—covering everything from full-service brokerage and benefits administration platforms to open-source modules that catalogue entitlements, track usage, and manage costs without per-employee SaaS fees.
+**Curated List of Employee Benefits Brokerage SaaS Platforms, PEOs & Open-Source Benefits Administration Projects**  
+*Focused on Benefits Administration, Carrier Connectivity, HRIS Integration & Self-Hosted Benefits Catalogues*  
+**Last updated: December 2026**
 
-**Examples** include Rippling, Sequoia, Nava Benefits, Newfront, Justworks, and bf_employee_experience (the category leaders).
+This repository is a comprehensive guide to **Corporate Benefits Brokerage**, **Employee Benefits Administration**, and **Professional Employer Organizations (PEOs)**. It tracks notable **SaaS platforms** and **open-source GitHub projects** that help employers, HR teams, finance leaders, and licensed brokers design, administer, and optimize employee benefits programs—from full-service enterprise brokerage and carrier connectivity to self-hosted open-source modules that catalogue entitlements, track usage, and manage costs without per-employee SaaS fees.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted benefits administration, open-source benefits cataloguing, and community-driven HR benefits tooling—ideal for organizations seeking data sovereignty and avoiding the per-employee pricing that dominates commercial benefits platforms. The open-source landscape is genuinely thin for **full brokerage services** (which require carrier relationships and licensed brokers), but functional for **benefits administration and catalogue management**: **bf_employee_experience** provides a complete benefits catalogue with eligibility rules, usage tracking, and cost analytics in Odoo .
+**Examples** include Marsh McLennan, Rippling, TriNet, Justworks, Insperity, Newfront, Nava Benefits, Sequoia, Frappe HR, Horilla, OrangeHRM, Open HRMS, and `bf_employee_experience`.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+> **💡 Open-Source vs. Brokerage Note:** The open-source landscape is thin for **full brokerage services** (which require carrier relationships, underwriting, and licensed brokers), but strong for **benefits administration, HRIS workflows, and catalogue management**—ideal for organizations seeking data sovereignty and avoiding per-employee-per-month (PEPM) SaaS fees.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## SaaS/Hosted Platforms
+---
+
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS & Hosted Platforms](#-saas--hosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The global **employee benefits brokerage** market is estimated at **$49.5 billion to $50.9 billion in 2026** (within a broader **$3.8 trillion to $4 trillion** global employee benefits ecosystem), growing steadily at ~5.4%–6.8% CAGR due to rising healthcare costs and complex regulatory compliance. The sector exhibits a **dual-nature structure**: **heavily consolidated at the enterprise top tier** among global giants (such as Marsh McLennan, Aon, and WTW) driving aggressive M&A, while remaining **highly fragmented across the SMB long tail**, where thousands of independent regional brokers and tech-enabled platforms compete on localized advisory and AI-driven administration.
+
+---
+
+## 💼 SaaS & Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -33,34 +54,65 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Nava Benefits](https://www.navabenefits.com/)** | Modern tech-enabled benefits brokerage with Nava HQ platform focused on cost containment. | **$0 direct software fee**; funded via carrier brokerage commissions (Broker of Record model) | No self-serve free trial; platform access is included upon appointing Nava as Broker of Record | **$100M–$250M** est. valuation ($10M–$50M est. revenue; acquired by Alliant) |
 | **[Sequoia](https://www.sequoia.com/)** | Full-service benefits brokerage and HR platform (Sequoia One PEO) for mid-market and tech companies. | Sequoia One PEO estimated at **$150–$350+ PEPM** | No free tier or self-serve trial; requires formal migration, contract, and underwriting | **Undisclosed** (privately held; services thousands of tech firms) |
 
-## Open-Source GitHub Projects
+---
 
-- **[bf_employee_experience (Odoo)](https://github.com/Symbifox/odoo-modules)**  
-  **The most complete open-source benefits catalogue with eligibility rules, usage tracking, and cost analytics.** **LGPL-3.0 licensed** for Odoo . **Five core models**: `bf.ex.benefit` (category, supplier, validity, cost model), `bf.ex.eligibility.rule` (readable criteria), `bf.ex.entitlement` (resolved right), `bf.ex.usage` (who used what at real cost), and `bf.ex.claim` (approval requests) . **Design rules**: rules are readable criteria—someone contesting entitlement can see why; manual grants require written reason and are never touched by cron; lost rights are closed, not deleted; confirmed usage lines are frozen . **Six indicators**: take-up rate per benefit, cost per benefit, cost per person, median seniority, turnover rate, and benefits nobody uses . **Privacy**: usage register (health-adjacent benefits) is readable only by the person and benefits administration (`hr.group_hr_user`), never by direct managers; catalogue visible to all staff with each person's eligibility shown . **Starter catalogue** includes 10 common Quebec benefits: group insurance after 3 months, group RRSP after a year, assistance programme, floating days, remote work, training budget, mobile phone, transit, fitness, and family-obligation leave . **Best for organizations already on Odoo** wanting a structured benefits catalogue with eligibility enforcement and cost visibility—not a brokerage service, but a solid administrative foundation.
+## 🔓 Open-Source GitHub Projects
 
-- **No open-source benefits brokerage exists** — **Brokerage requires licensed brokers, carrier relationships, and regulatory compliance** that cannot be replicated by software alone. Open-source projects can handle benefits administration and cataloguing, but the actual brokerage function—negotiating with carriers, placing coverage, and advising on plan design—remains a licensed professional service.
+*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
 
-### Additional Strong Open-Source Options
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **GPL-3.0 open-source HRMS with benefits-adjacent features** including employee benefit claims, expense claims, leave management, and payroll. **Best for teams wanting benefits administration within a complete open-source HR suite** rather than a standalone benefits tool.
 
-- **Euron Open HRMS** — **MIT-licensed HRMS with benefits modules** covering perks, family benefits, and insurance . **Best as a broader HR foundation** that includes benefits alongside payroll, leave, and performance—not a dedicated benefits catalogue like bf_employee_experience.
-- **Frappe HR** — **GPL-3.0 HRMS with benefits-adjacent features** including expense claims, leave, and payroll . **Best for teams wanting benefits administration within a complete HR suite** rather than a standalone benefits tool.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  **LGPL-3.0 open-source HRMS built on Django** featuring employee onboarding, payroll, allowances, deductions, and HR workflows. **Best for organizations seeking a modern, customizable Python/Django HR foundation** to manage employee entitlements and compensation.
 
-**Frameworks for building custom systems**: The open-source path to benefits brokerage is **administration, not brokerage**. Use **bf_employee_experience** for a structured benefits catalogue with eligibility rules and cost analytics, and pair with **Euron Open HRMS** or **Frappe HR** for broader HR administration. For actual brokerage services—carrier negotiation, plan placement, and compliance advisory—commercial brokers (Sequoia, Nava, Newfront) or PEOs (Justworks, TriNet) remain necessary.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  **GPL-3.0 open-source HR management system** offering personnel information management, leave, time tracking, and benefits/compensation tracking modules. **Best for SMBs wanting a battle-tested, self-hosted HRIS** with a large community.
 
-## How to Contribute
+- **[CybroOdoo Open HRMS](https://github.com/CybroOdoo/OpenHRMS)** [![GitHub stars](https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white)](https://github.com/CybroOdoo/OpenHRMS/stargazers)  
+  **LGPL-3.0 open-source HRMS suite for Odoo** covering perks, family benefits, insurance tracking, payroll, and leave. **Best as a broader Odoo HR foundation** that includes benefits alongside core HR operations.
+
+- **[bf_employee_experience (Odoo)](https://github.com/Symbifox/odoo-modules)** [![GitHub stars](https://img.shields.io/github/stars/Symbifox/odoo-modules?style=social&color=white)](https://github.com/Symbifox/odoo-modules/stargazers)  
+  **The most complete open-source benefits catalogue with eligibility rules, usage tracking, and cost analytics** (**LGPL-3.0 licensed** for Odoo). Features five core models (`bf.ex.benefit`, `bf.ex.eligibility.rule`, `bf.ex.entitlement`, `bf.ex.usage`, `bf.ex.claim`), strict privacy controls (`hr.group_hr_user`), and a starter catalogue of 10 common benefits. **Best for organizations already on Odoo** wanting structured benefits administration without per-employee SaaS fees.
+
+> **🧭 Architecture Takeaway:** The open-source path to corporate benefits is **administration, not brokerage**. Use **bf_employee_experience**, **Frappe HR**, **Horilla**, or **OrangeHRM** for self-hosted benefits catalogues and HRIS workflows, while partnering with licensed commercial brokers (Marsh McLennan, Newfront, Nava) or PEOs (Rippling, TriNet, Justworks, Insperity) for carrier negotiation and plan placement.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
+2. Add/edit entries in `README.md` (follow existing table and list formats).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+Also check out our parent curated index: **[Awesome-Awesome-Awesome](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)**!
 
-## Disclaimer
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-- Benefits platforms handle sensitive employee data including health information, dependent details, and enrollment elections; enforce strict access controls (bf_employee_experience restricts usage registers to the employee and benefits admin, never managers ), encryption, and compliance with HIPAA, ERISA, and applicable data protection regulations.
-- **Brokerage and administration are different layers.** **Commercial platforms (Sequoia, Nava, Newfront) provide licensed brokerage**—carrier relationships, plan negotiation, and compliance advisory—that no open-source project can replicate. **PEOs (Justworks, TriNet, Insperity) bundle benefits with co-employment**, shifting HR compliance burden but adding a layer of employment relationship. **bf_employee_experience is an administration tool**—it catalogues benefits, enforces eligibility rules, and tracks costs, but does not negotiate with carriers or place coverage . **Validate whether you need brokerage services (Sequoia, Nava), PEO outsourcing (Justworks, TriNet), or self-managed administration (bf_employee_experience)** before committing.
+- Benefits platforms handle sensitive employee data including health information, dependent details, and enrollment elections; enforce strict access controls, encryption, and compliance with HIPAA, ERISA, and applicable data protection regulations.
+- **Brokerage and administration are different layers.** Commercial platforms provide licensed brokerage—carrier relationships, plan negotiation, and compliance advisory—that no open-source project can replicate. Validate whether you need brokerage services, PEO outsourcing, or self-managed administration before committing.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Corporate-Benefits-Brokerage&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Corporate-Benefits-Brokerage&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Corporate Benefits Brokerage**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your HR, finance, and engineering networks
+
+☕ **Buy me a coffee / Sponsor my open-source work:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
