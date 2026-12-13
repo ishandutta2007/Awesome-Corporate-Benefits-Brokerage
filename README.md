@@ -22,29 +22,16 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Rippling Benefits Brokerage](https://www.rippling.com/)**  
-  **Unified HR, IT, and benefits platform with embedded brokerage.** Rippling combines benefits administration with payroll, devices, and app management in one system. Starting at **$8 per user/month** for the core platform. Positioned for companies wanting to consolidate HR operations and benefits under a single vendor.
-
-- **[Sequoia](https://www.sequoia.com/)**  
-  **Full-service benefits brokerage and HR platform.** Sequoia provides brokerage services alongside benefits administration, compliance support, and employee experience tools. Positioned for mid-market to enterprise organizations wanting a comprehensive outsourced benefits function.
-
-- **[Nava Benefits](https://www.navabenefits.com/)**  
-  **Modern benefits brokerage with a technology-first approach.** Nava combines licensed brokers with a benefits administration platform, focused on cost containment and employee experience. Positioned for employers seeking a tech-enabled brokerage alternative to traditional incumbents.
-
-- **[Newfront](https://www.newfront.com/)**  
-  **Tech-enabled insurance brokerage with a benefits focus.** Newfront provides business insurance and employee benefits through a modern platform with analytics and compliance tools. Positioned for startups and mid-market companies wanting brokerage with better technology.
-
-- **[Justworks](https://www.justworks.com/)**  
-  **PEO and benefits platform for small businesses.** Justworks bundles payroll, benefits, compliance, and HR support into a single per-employee subscription. Positioned for small businesses wanting to outsource benefits administration and compliance.
-
-- **[TriNet](https://www.trinet.com/)**  
-  **PEO with comprehensive benefits administration.** TriNet provides HR outsourcing including benefits, payroll, and risk management for small and mid-sized businesses. Positioned for companies wanting a full PEO relationship.
-
-- **[Insperity](https://www.insperity.com/)**  
-  **PEO and HR services with benefits brokerage.** Insperity offers benefits administration, payroll, and HR support through a co-employment model. Positioned for growing businesses wanting comprehensive HR outsourcing.
-
-- **[Marsh McLennan](https://www.marshmclennan.com/)**  
-  **Enterprise brokerage and risk advisory.** Marsh McLennan provides benefits brokerage and consulting for large organizations through its Mercer and Marsh businesses. Positioned for enterprises needing global benefits strategy and compliance.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Free Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Marsh McLennan](https://www.marshmclennan.com/)** | Enterprise brokerage and risk advisory via Mercer and Marsh for global benefits strategy and compliance. | Carrier-paid commissions (typically 5%–20% of premiums) or negotiated enterprise consulting retainers | No public free tier or self-serve trial; consultation and custom scoping only | **~$100B–$105B** market cap ($26.98B FY2025 revenue) |
+| **[Rippling Benefits Brokerage](https://www.rippling.com/)** | Unified HR, IT, and benefits platform with embedded brokerage, payroll, devices, and app management. | Starts at **$8/user/month** + monthly base platform fee | No public free trial; eligible VC-backed US startups get **up to 6 months free** via startup program | **$16.8B** valuation (Series G, May 2025; >$1B ARR) |
+| **[TriNet](https://www.trinet.com/)** | PEO with comprehensive benefits administration, payroll, and risk management for SMBs. | PEO starts at **$100–$300+ PEPM** (5+ employee minimum); standalone HRIS starts at **$10–$33 PEPM** | No free tier or self-serve trial; requires sales consultation and custom scoping | **~$2.8B–$3.0B** market cap (NYSE: TNET) |
+| **[Justworks](https://www.justworks.com/)** | PEO and benefits platform for small businesses bundling payroll, benefits, compliance, and HR support. | Basic starts at **$49–$59 PEPM**; Plus (with health benefits) starts at **$99 PEPM**; EOR at **$599 PEPM** | No free tier or self-serve trial; guided demos and sales consultations only | **~$2B** valuation ($500M+ annual net revenue) |
+| **[Insperity](https://www.insperity.com/)** | PEO and HR services with benefits brokerage, payroll, and HR support via a co-employment model. | Flagship PEO starts at **$150–$210 PEPM** (plus direct workforce cost allocations) | No free tier or self-serve trial; requires consultation and formal onboarding | **~$1.8B–$1.9B** market cap ($6.9B TTM revenue) |
+| **[Newfront](https://www.newfront.com/)** | Tech-enabled insurance brokerage with Navigator dashboard, Benji AI, analytics, and compliance tools. | **$0 direct software fee**; funded via carrier commissions (5%–20%, avg 10%–12%) or up to 2% AUM advisory fee | No self-serve free trial; platform access is included upon appointing Newfront as Broker of Record | **Up to $1.3B** acquisition by WTW ($150M–$300M est. revenue) |
+| **[Nava Benefits](https://www.navabenefits.com/)** | Modern tech-enabled benefits brokerage with Nava HQ platform focused on cost containment. | **$0 direct software fee**; funded via carrier brokerage commissions (Broker of Record model) | No self-serve free trial; platform access is included upon appointing Nava as Broker of Record | **$100M–$250M** est. valuation ($10M–$50M est. revenue; acquired by Alliant) |
+| **[Sequoia](https://www.sequoia.com/)** | Full-service benefits brokerage and HR platform (Sequoia One PEO) for mid-market and tech companies. | Sequoia One PEO estimated at **$150–$350+ PEPM** | No free tier or self-serve trial; requires formal migration, contract, and underwriting | **Undisclosed** (privately held; services thousands of tech firms) |
 
 ## Open-Source GitHub Projects
 
