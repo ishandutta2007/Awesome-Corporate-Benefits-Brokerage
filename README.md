@@ -58,7 +58,7 @@ The global **employee benefits brokerage** market is estimated at **$49.5 billio
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub_Stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 - **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **GPL-3.0 open-source HRMS with benefits-adjacent features** including employee benefit claims, expense claims, leave management, and payroll. **Best for teams wanting benefits administration within a complete open-source HR suite** rather than a standalone benefits tool.
