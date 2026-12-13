@@ -1,6 +1,6 @@
 # Awesome-Corporate-Benefits-Brokerage
 
-# Top Corporate Benefits Brokerage Ecosystem
+## Top Corporate Benefits Brokerage Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Benefits Administration, Carrier Connectivity & Self-Hosted Benefits Catalogues*  
